@@ -1,0 +1,6 @@
+{
+  "name": "storybroker",
+  "metadata": { "description": "StoryBroker: film rights maps and deal packages." },
+  "owner": { "name": "Christian Kai" },
+  "plugins": [{ "name": "storybroker", "source": "./plugin", "description": "Who owns what in a film, what blocks release, and who has to say yes." }]
+}

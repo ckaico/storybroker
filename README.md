@@ -19,32 +19,23 @@ Built for three jobs:
 
 ## Install
 
-Requires Node 20 or later.
+In Claude Code, one line:
 
-**Claude Code**
-
-```bash
-claude mcp add storybroker -- npx -y storybroker
+```
+/plugin install storybroker --marketplace ckaico/storybroker
 ```
 
-**Claude Desktop** (`claude_desktop_config.json`)
+You need Node 20 or later. No account, no build step. Claude Code before 2.1.275 takes two lines: `/plugin marketplace add ckaico/storybroker`, then `/plugin install storybroker@storybroker`.
+
+**Claude Desktop** (`claude_desktop_config.json`) and other MCP hosts, without the skill:
 
 ```json
 {
   "mcpServers": {
-    "storybroker": { "command": "npx", "args": ["-y", "storybroker"] }
+    "storybroker": { "command": "npx", "args": ["-y", "github:ckaico/storybroker"] }
   }
 }
 ```
-
-**From a local checkout**
-
-```bash
-bun install && bun run build
-claude mcp add storybroker -- node /absolute/path/to/storybroker/dist/index.js
-```
-
-**The skill (recommended).** Copy `skill/` to `~/.claude/skills/storybroker/` so Claude follows the rights-mapping workflow and its rules.
 
 ## Use
 
@@ -99,7 +90,7 @@ Files stay in your folder. StoryBroker reads them locally and writes only to `.s
 
 ```bash
 bun install
-bun run build      # dist/index.js for Node
+bun run build      # rebuilds plugin/dist, which is committed
 bun run test       # end-to-end test over stdio against the example project
 ```
 

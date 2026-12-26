@@ -29,7 +29,7 @@ pdf += `xref\n0 ${objs.length + 1}\n0000000000 65535 f \n${offs.map((o) => `${St
 writeFileSync(path.join(proj, "03_music/soundtrack_quitclaim.pdf"), pdf);
 
 const runtime = process.argv[2] ?? "bun";
-const entry = runtime === "bun" ? path.join(repo, "src/index.ts") : path.join(repo, "dist/index.js");
+const entry = runtime === "bun" ? path.join(repo, "src/index.ts") : path.join(repo, "plugin/dist/index.js");
 const client = new Client({ name: "smoke", version: "0" });
 await client.connect(new StdioClientTransport({ command: runtime, args: [entry] }));
 

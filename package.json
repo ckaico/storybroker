@@ -1,33 +1,47 @@
 {
   "name": "storybroker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Every story has a paper trail. StoryBroker turns it into a deal. Who owns what, what is blocking release, and who has to say yes, packaged for your attorney, a buyer or a distributor. MCP server for Claude.",
   "license": "Apache-2.0",
   "homepage": "https://www.story.broker",
-  "repository": { "type": "git", "url": "git+https://github.com/ckaico/storybroker.git" },
-  "bugs": { "url": "https://github.com/ckaico/storybroker/issues" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckaico/storybroker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckaico/storybroker/issues"
+  },
   "type": "module",
   "bin": {
-    "storybroker": "dist/index.js"
+    "storybroker": "plugin/dist/index.js"
   },
-  "files": ["dist", "skill", "README.md", "NOTICE"],
+  "files": [
+    "plugin",
+    "README.md",
+    "NOTICE"
+  ],
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "build": "bun build src/index.ts --target=node --outfile dist/index.js --packages=external",
+    "build": "bun build src/index.ts --target=node --outfile plugin/dist/index.js",
     "test": "bun test/smoke.ts",
     "prepublishOnly": "bun run build && bun test/smoke.ts"
   },
-  "keywords": ["mcp", "film", "rights", "chain of title", "entertainment", "licensing"],
-  "dependencies": {
+  "keywords": [
+    "mcp",
+    "film",
+    "rights",
+    "chain of title",
+    "entertainment",
+    "licensing"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "mammoth": "^1.13.0",
     "unpdf": "^2.1.0",
     "zod": "4"
-  },
-  "devDependencies": {
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "name": "storybroker",
+  "version": "0.1.1",
+  "description": "Point Claude at a film project folder and get a rights map, what is blocking release, and a package an entertainment attorney or buyer can work from. Not legal advice.",
+  "author": { "name": "Christian Kai", "url": "https://github.com/ckaico" },
+  "homepage": "https://www.story.broker",
+  "repository": "https://github.com/ckaico/storybroker",
+  "license": "Apache-2.0",
+  "mcpServers": { "storybroker": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"] } }
+}

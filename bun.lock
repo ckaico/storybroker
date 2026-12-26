@@ -4,15 +4,13 @@
   "workspaces": {
     "": {
       "name": "storybroker-mcp",
-      "dependencies": {
+      "devDependencies": {
         "@modelcontextprotocol/sdk": "^1.32.2",
+        "@types/node": "^26.6.6",
         "mammoth": "^1.13.0",
+        "typescript": "^7.0.2",
         "unpdf": "^2.1.0",
         "zod": "4",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.6",
-        "typescript": "^7.0.2",
       },
     },
   },

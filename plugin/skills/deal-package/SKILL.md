@@ -1,6 +1,6 @@
 ---
-name: storybroker
-description: Turn a film, series or story project folder into a deal package: map the rights, check readiness to release, re-release or sell, and write a one-page pitch. Use when someone points at a folder of scripts, bibles, contracts, licenses, talent agreements, music cue sheets, delivery documents or notes and wants to know who owns what, what is missing, and what to do next. Requires the storybroker MCP server.
+name: deal-package
+description: "Turn a film, series or story project folder into a deal package: map the rights, check readiness to release, re-release or sell, and write a one-page pitch. Use when someone points at a folder of scripts, bibles, contracts, licenses, talent agreements, music cue sheets, delivery documents or notes and wants to know who owns what, what is missing, and what to do next. Requires the storybroker MCP server."
 ---
 
 # StoryBroker: rights mapping

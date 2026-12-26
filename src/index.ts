@@ -8,7 +8,7 @@ import { DISCLAIMER, exportPackage, readinessMarkdown, rightsMapMarkdown } from 
 import { pitchGaps, pitchMarkdown } from "./pitch.js";
 import { DOC_CATEGORIES, GOALS, OFFER_TYPES, RIGHT_CATEGORIES, RIGHT_STATUSES, type Manifest } from "./types.js";
 
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 
 const INSTRUCTIONS = `StoryBroker turns a film or story project folder into a deal package: a rights map, a readiness check for release, re-release or sale, and a one-page pitch.
 
